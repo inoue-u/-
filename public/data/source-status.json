@@ -1,6 +1,6 @@
 {
   "policy": "Official sources are monitored daily. A changed page enters editorial verification; the collector never guesses or auto-publishes ambiguous dates.",
-  "checkedAt": "2026-12-08T06:03:55.019Z",
+  "checkedAt": "2026-12-09T03:40:20.237Z",
   "sources": [
     {
       "region": "Prefecture-wide",
@@ -8,8 +8,8 @@
       "url": "https://www.pref.fukushima.lg.jp/calendar/",
       "status": "reachable",
       "changed": true,
-      "hash": "27c6f83e4eb886ea0bcf6298a430e0fa02c542ecae46f0985390d9abc46afdc9",
-      "checkedAt": "2026-12-08T06:03:55.019Z"
+      "hash": "56b4d2153e93aaa4a2ccac860a071c03bab9a44f4ede036e3c5432771aeea80a",
+      "checkedAt": "2026-12-09T03:40:20.237Z"
     },
     {
       "region": "Nakadori",
@@ -18,7 +18,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "67fe2bc3b388157dc3e410db31d24ea5cc09163162aa8193af2cf6b53e38df86",
-      "checkedAt": "2026-12-08T06:03:55.019Z"
+      "checkedAt": "2026-12-09T03:40:20.237Z"
     },
     {
       "region": "Nakadori",
@@ -27,7 +27,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "d732f74bd988c6bee36f1e5d01192852b1776136f5f93f181d68b67aea1c1f42",
-      "checkedAt": "2026-12-08T06:03:55.019Z"
+      "checkedAt": "2026-12-09T03:40:20.237Z"
     },
     {
       "region": "Aizu",
@@ -35,7 +35,7 @@
       "url": "https://www.city.aizuwakamatsu.fukushima.jp/index_php/event_callen/",
       "status": "held",
       "changed": false,
-      "checkedAt": "2026-12-08T06:03:55.019Z",
+      "checkedAt": "2026-12-09T03:40:20.237Z",
       "reason": "Error: HTTP 404"
     },
     {
@@ -43,9 +43,9 @@
       "name": "Iwaki City",
       "url": "https://www.city.iwaki.lg.jp/www/genre/1452741939257/index.html",
       "status": "reachable",
-      "changed": false,
-      "hash": "35b07c8369992a5a65d203debd46d6807f2634cd92e8b12e0c1f7b7b7f4ac2bb",
-      "checkedAt": "2026-12-08T06:03:55.019Z"
+      "changed": true,
+      "hash": "00ba2e3c654b814c400e620f43f17d050cab77666aeee713ac80eab4a16276e2",
+      "checkedAt": "2026-12-09T03:40:20.237Z"
     }
   ]
 }
