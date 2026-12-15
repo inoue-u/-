@@ -1,6 +1,6 @@
 {
   "policy": "Official sources are monitored daily. A changed page enters editorial verification; the collector never guesses or auto-publishes ambiguous dates.",
-  "checkedAt": "2026-12-14T07:45:53.817Z",
+  "checkedAt": "2026-12-15T13:51:35.356Z",
   "sources": [
     {
       "region": "Prefecture-wide",
@@ -8,17 +8,17 @@
       "url": "https://www.pref.fukushima.lg.jp/calendar/",
       "status": "reachable",
       "changed": true,
-      "hash": "2effc6be0c2e260b5b34be9de38c4dd31b93cb652c25e67daae5e853ad49f2d7",
-      "checkedAt": "2026-12-14T07:45:53.817Z"
+      "hash": "ccedfee021ab21e9b264b5d140b7ee597125966e042869d4411e14275b992f9d",
+      "checkedAt": "2026-12-15T13:51:35.356Z"
     },
     {
       "region": "Nakadori",
       "name": "Fukushima City",
       "url": "https://www.city.fukushima.fukushima.jp/calendar.html",
       "status": "reachable",
-      "changed": false,
-      "hash": "5af9cc8cf06b8fd50b9188fc73d2699e4f5163d8a6926de2dc4d35dee4d3db25",
-      "checkedAt": "2026-12-14T07:45:53.817Z"
+      "changed": true,
+      "hash": "8771df37a40cc40d64b5fdd15724b8d1ed0e90012d334c29986e52a726930fee",
+      "checkedAt": "2026-12-15T13:51:35.356Z"
     },
     {
       "region": "Nakadori",
@@ -27,7 +27,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "d732f74bd988c6bee36f1e5d01192852b1776136f5f93f181d68b67aea1c1f42",
-      "checkedAt": "2026-12-14T07:45:53.817Z"
+      "checkedAt": "2026-12-15T13:51:35.356Z"
     },
     {
       "region": "Aizu",
@@ -35,7 +35,7 @@
       "url": "https://www.city.aizuwakamatsu.fukushima.jp/index_php/event_callen/",
       "status": "held",
       "changed": false,
-      "checkedAt": "2026-12-14T07:45:53.817Z",
+      "checkedAt": "2026-12-15T13:51:35.356Z",
       "reason": "Error: HTTP 404"
     },
     {
@@ -45,7 +45,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "00ba2e3c654b814c400e620f43f17d050cab77666aeee713ac80eab4a16276e2",
-      "checkedAt": "2026-12-14T07:45:53.817Z"
+      "checkedAt": "2026-12-15T13:51:35.356Z"
     }
   ]
 }
