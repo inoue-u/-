@@ -1,6 +1,6 @@
 {
   "policy": "Official sources are monitored daily. A changed page enters editorial verification; the collector never guesses or auto-publishes ambiguous dates.",
-  "checkedAt": "2026-12-19T21:12:13.156Z",
+  "checkedAt": "2026-12-20T21:29:45.652Z",
   "sources": [
     {
       "region": "Prefecture-wide",
@@ -8,8 +8,8 @@
       "url": "https://www.pref.fukushima.lg.jp/calendar/",
       "status": "reachable",
       "changed": true,
-      "hash": "460e001fc94121c6ed3d9aa70bbf5327b77bdaf435c13080439b09d04158d9f9",
-      "checkedAt": "2026-12-19T21:12:13.156Z"
+      "hash": "bb472b0faf62de593525a4cecc828faec2489e31749c9f3a4bb1c90cefeee162",
+      "checkedAt": "2026-12-20T21:29:45.652Z"
     },
     {
       "region": "Nakadori",
@@ -18,7 +18,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "8771df37a40cc40d64b5fdd15724b8d1ed0e90012d334c29986e52a726930fee",
-      "checkedAt": "2026-12-19T21:12:13.156Z"
+      "checkedAt": "2026-12-20T21:29:45.652Z"
     },
     {
       "region": "Nakadori",
@@ -27,7 +27,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "d732f74bd988c6bee36f1e5d01192852b1776136f5f93f181d68b67aea1c1f42",
-      "checkedAt": "2026-12-19T21:12:13.156Z"
+      "checkedAt": "2026-12-20T21:29:45.652Z"
     },
     {
       "region": "Aizu",
@@ -35,7 +35,7 @@
       "url": "https://www.city.aizuwakamatsu.fukushima.jp/index_php/event_callen/",
       "status": "held",
       "changed": false,
-      "checkedAt": "2026-12-19T21:12:13.156Z",
+      "checkedAt": "2026-12-20T21:29:45.652Z",
       "reason": "Error: HTTP 404"
     },
     {
@@ -45,7 +45,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "00ba2e3c654b814c400e620f43f17d050cab77666aeee713ac80eab4a16276e2",
-      "checkedAt": "2026-12-19T21:12:13.156Z"
+      "checkedAt": "2026-12-20T21:29:45.652Z"
     }
   ]
 }
