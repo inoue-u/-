@@ -1,6 +1,6 @@
 {
   "policy": "Official sources are monitored daily. A changed page enters editorial verification; the collector never guesses or auto-publishes ambiguous dates.",
-  "checkedAt": "2026-12-31T00:00:31.500Z",
+  "checkedAt": "2026-12-31T23:29:05.243Z",
   "sources": [
     {
       "region": "Prefecture-wide",
@@ -8,17 +8,17 @@
       "url": "https://www.pref.fukushima.lg.jp/calendar/",
       "status": "reachable",
       "changed": true,
-      "hash": "b9761b8576babc94fa96a795b516bca2b62e1d5cdbd56034a823cb52def16893",
-      "checkedAt": "2026-12-31T00:00:31.500Z"
+      "hash": "586a0d29c557c974ff4165174bb98a65117959a834f0480131a316ec23179151",
+      "checkedAt": "2026-12-31T23:29:05.243Z"
     },
     {
       "region": "Nakadori",
       "name": "Fukushima City",
       "url": "https://www.city.fukushima.fukushima.jp/calendar.html",
       "status": "reachable",
-      "changed": false,
-      "hash": "8771df37a40cc40d64b5fdd15724b8d1ed0e90012d334c29986e52a726930fee",
-      "checkedAt": "2026-12-31T00:00:31.500Z"
+      "changed": true,
+      "hash": "5f81212e348d0e4386b2b7fa89edbfae4b70bbd33aaa7f156ca6c0a5d5bd5a5c",
+      "checkedAt": "2026-12-31T23:29:05.243Z"
     },
     {
       "region": "Nakadori",
@@ -27,7 +27,7 @@
       "status": "reachable",
       "changed": false,
       "hash": "064b6c34362352f4bf4e408715989700532dfccf8d73c3383b14c63321e51b24",
-      "checkedAt": "2026-12-31T00:00:31.500Z"
+      "checkedAt": "2026-12-31T23:29:05.243Z"
     },
     {
       "region": "Aizu",
@@ -35,7 +35,7 @@
       "url": "https://www.city.aizuwakamatsu.fukushima.jp/index_php/event_callen/",
       "status": "held",
       "changed": false,
-      "checkedAt": "2026-12-31T00:00:31.500Z",
+      "checkedAt": "2026-12-31T23:29:05.243Z",
       "reason": "Error: HTTP 404"
     },
     {
@@ -43,9 +43,9 @@
       "name": "Iwaki City",
       "url": "https://www.city.iwaki.lg.jp/www/genre/1452741939257/index.html",
       "status": "reachable",
-      "changed": false,
-      "hash": "00ba2e3c654b814c400e620f43f17d050cab77666aeee713ac80eab4a16276e2",
-      "checkedAt": "2026-12-31T00:00:31.500Z"
+      "changed": true,
+      "hash": "cdd508df9acf5815256080f07a21c63b938efcb1d8987496000c7d79fb418165",
+      "checkedAt": "2026-12-31T23:29:05.243Z"
     }
   ]
 }
